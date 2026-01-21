@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "426716988353",
+    "project_id": "fdcp-student-potal",
+    "storage_bucket": "fdcp-student-potal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426716988353:android:af900c9399ba8864702540",
+        "android_client_info": {
+          "package_name": "com.example.flutter_new_proj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxnQZst_19HU-dOexipHBXYq1nP_IW7CI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
